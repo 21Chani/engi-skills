@@ -107,7 +107,8 @@ its `post` confirmation; questions it needs answered still come first.
 If it isn't available, write the body the usual way: follow the repo's PR template if there is
 one, otherwise a few plain lines on what the PR does and why.
 
-For a stacked PR, the first line says what it builds on: "Stacked on #42; merge that first."
+For a stacked PR, the body says nothing about the stack; the base branch already shows what it
+builds on.
 
 ## 5. Push and open
 

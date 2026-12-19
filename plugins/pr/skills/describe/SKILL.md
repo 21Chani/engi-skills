@@ -55,6 +55,10 @@ Sort what you found:
 - **Leave out:** file paths, class and method names (unless the reader needs them to find or
   use the thing), lifecycle hooks, how it was implemented, "both commits compile", and
   anything the diff already says plainly.
+- **Leave out, the PR page shows it:** the base branch, that the PR is stacked or which PR to
+  merge first ("Stacked on #258; merge that first."), branch names, commit or file counts,
+  reviewers, labels, CI status. A dependency GitHub can't show (a PR in another repo, a deploy
+  that must go first) is a reviewer-must-act item above instead.
 - **Never:** what Claude checked or didn't. The session sees only part of the work; the
   author runs the app, plays it, clicks through it, and doesn't narrate that to Claude. "I've
   only checked this in code" describes the session, not the change. Same for a test plan
@@ -145,6 +149,7 @@ leftovers from a session:
   "as discussed";
 - labels that announce a caveat: "Heads up:", "Note:", "Worth noting", "Keep in mind";
 - instructions to the reviewer nobody asked for: "Look in X and try A, B and C";
+- PR metadata restated as prose: "Stacked on #258; merge that first.", "Targets `develop`.";
 - hedges about the author's own work: "should work", "seems to fix".
 
 These are examples, not the whole list. Calibrate against the house style from section 1: if
